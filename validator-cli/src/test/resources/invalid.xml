@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student id="1">
+        <name>Alice</name>
+        <age>-5</age>
+        <major>Computer Science</major>
+    </student>
+    <student>
+        <name>Bob</name>
+        <age>23</age>
+        <major>Mathematics</major>
+    </student>
+</students>
